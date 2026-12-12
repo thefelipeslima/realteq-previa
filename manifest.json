@@ -1,0 +1,31 @@
+{
+  "name": "RealteQ",
+  "short_name": "RealteQ",
+  "description": "Tecnologia em Automação em Belo Horizonte",
+  "start_url": "/realteq-previa/",
+  "scope": "/realteq-previa/",
+  "display": "standalone",
+  "lang": "pt-BR",
+  "background_color": "#fffaea",
+  "theme_color": "#fffaea",
+  "icons": [
+    {
+      "src": "/realteq-previa/img/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/realteq-previa/img/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/realteq-previa/img/icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
